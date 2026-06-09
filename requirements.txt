@@ -1,0 +1,7 @@
+gymnasium>=0.29
+highway-env>=1.8.2
+stable-baselines3[extra]>=2.2.1
+tensorboard>=2.14
+imageio>=2.31
+imageio-ffmpeg>=0.4.9
+moviepy>=1.0.3,<2   # 2.x removed moviepy.editor, which torch's add_video needs
